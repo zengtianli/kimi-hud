@@ -1,5 +1,7 @@
 # kimi-hud
 
+**中文** | [English](README_EN.md)
+
 [Kimi Code CLI](https://www.kimi.com/code/docs/en/) 的常驻用量 HUD（claude-hud 风格外挂面板）。
 
 A persistent usage HUD for Kimi Code CLI — a [claude-hud](https://github.com/jarrodwatts/claude-hud)-style side panel.
